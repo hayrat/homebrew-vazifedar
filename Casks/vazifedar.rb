@@ -2,8 +2,8 @@
 # the next release overwrites this file. Version and checksum are filled in
 # from the DMG that was just notarized and published.
 cask "vazifedar" do
-  version "0.0.36"
-  sha256 "d86dfb4e6bea787bd9fb0b79a153679f3f42ef47edc5aaa2df8e7b0ba57ad558"
+  version "0.0.37"
+  sha256 "b4205bde4b33ab3f07bbdae4766f9331cbffb20c352a36241154623b57b178d1"
 
   url "https://github.com/hayrat/homebrew-vazifedar/releases/download/macos-#{version}/Vazifedar.dmg",
       verified: "github.com/hayrat/homebrew-vazifedar/"
